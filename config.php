@@ -3,7 +3,7 @@
  *
  * @created    2025-12-02
  * @package    op-unit-database-testcase
- * @copyright  2025 Tomoaki Nagahara All Rights Reserved.
+ * @copyright  Tomoaki Nagahara
  */
 
 /**	Declare strict type
@@ -18,7 +18,7 @@ namespace OP;
 
 //	...
 return [
-	'scheme'  => 'mysql',
+	'driver'  => 'mysql',
 	'host'    => 'localhost',
 	'port'    =>  null,
 	'user'    => 'testcase',
